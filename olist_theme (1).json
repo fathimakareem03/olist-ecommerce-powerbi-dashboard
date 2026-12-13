@@ -1,0 +1,82 @@
+{
+  "name": "Olist E-Commerce Theme",
+  "dataColors": [
+    "#2E5EAA",
+    "#4CAF87",
+    "#E86A5C",
+    "#1B2A4A",
+    "#7FA6D6",
+    "#8BD0B4",
+    "#F0A99C",
+    "#5F5E5A"
+  ],
+  "background": "#F5F6FA",
+  "foreground": "#2B2B2B",
+  "tableAccent": "#2E5EAA",
+  "good": "#4CAF87",
+  "bad": "#E86A5C",
+  "neutral": "#5F5E5A",
+  "maximum": "#1B2A4A",
+  "center": "#7FA6D6",
+  "minimum": "#F5F6FA",
+  "null": "#B4B2A9",
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#1B2A4A" } },
+            "fontSize": 14,
+            "bold": true
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "outspacePane": [
+          {
+            "backgroundColor": { "solid": { "color": "#F5F6FA" } }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1B2A4A" } },
+            "fontSize": 24
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#5F5E5A" } },
+            "fontSize": 12
+          }
+        ]
+      }
+    }
+  },
+
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#1B2A4A",
+      "fontSize": 14
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#2B2B2B",
+      "fontSize": 10
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B2A4A",
+      "fontSize": 24
+    }
+  }
+}
