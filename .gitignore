@@ -1,0 +1,8 @@
+# Large raw data - download from Kaggle instead
+*.csv
+data/
+
+# Power BI temp/recovery files
+*.pbix.tmp
+~*.pbix
+.pbi/
